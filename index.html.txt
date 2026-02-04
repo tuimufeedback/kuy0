@@ -35,7 +35,7 @@
 
 // =========== CONFIG ===========
 // Put your Shopee short code here (the rút gọn Shopee code)
-const shopeeCode = "805SQETqCU";
+const shopeeCode = "8zzUEUAMen";
 const iosUrl = `https://s.shopee.vn/${shopeeCode}`;
 const androidIntent = `intent://s.shopee.vn/${shopeeCode}#Intent;scheme=https;package=com.shopee.vn;end`;
 // Chrome navigate scheme (attempt to open Chrome directly)
@@ -132,3 +132,4 @@ document.getElementById('manual').addEventListener('click', manualOpen);
 </script>
 </body>
 </html>
+
